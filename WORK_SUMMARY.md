@@ -32,5 +32,12 @@ The following tasks were completed to improve code quality and compliance:
 3.  **Project Metadata:**
     - Updated `package.json` author to "Signature Menswear Team".
 
+4.  **Readability & Contrast Improvements:**
+    - Updated the primary brand color from `#007aff` to `#0056b3` (darker blue) to improve contrast and meet WCAG AA standards.
+    - Darkened hover states to `#004494` for better interactivity.
+    - Applied these changes globally (buttons, links, focus rings) to ensure consistency.
+
 ## Current Status
 All linting checks (`npm run lint`) pass successfully. The website is verified to be clean and follows the established coding standards.
+
+**Verified on 2026-01-30:** Verified visually with Playwright screenshots showing improved contrast on the CTA button and clean layout.
