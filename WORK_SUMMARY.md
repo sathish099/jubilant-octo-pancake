@@ -32,5 +32,10 @@ The following tasks were completed to improve code quality and compliance:
 3.  **Project Metadata:**
     - Updated `package.json` author to "Signature Menswear Team".
 
+4.  **Brand Identity & Readability Improvements:**
+    - Updated primary brand color to `#0056b3` (darker blue) and hover state to `#004494` for improved contrast and accessibility.
+    - Increased opacity of the text overlay in the "Trend Setter" section to 70% (`rgba(0, 0, 0, 0.7)`) to ensure text readability against the video background.
+    - Standardized focus indicators and navigation link colors to match the new brand palette.
+
 ## Current Status
 All linting checks (`npm run lint`) pass successfully. The website is verified to be clean and follows the established coding standards.
