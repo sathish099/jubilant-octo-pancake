@@ -37,5 +37,8 @@ The following tasks were completed to improve code quality and compliance:
     - Increased opacity of the text overlay in the "Trend Setter" section to 70% (`rgba(0, 0, 0, 0.7)`) to ensure text readability against the video background.
     - Standardized focus indicators and navigation link colors to match the new brand palette.
 
+5.  **Navigation & Workability:**
+    - Wrapped the logo in the header with an anchor tag linking to `#home` to improve user navigation and experience.
+
 ## Current Status
 All linting checks (`npm run lint`) pass successfully. The website is verified to be clean and follows the established coding standards.
